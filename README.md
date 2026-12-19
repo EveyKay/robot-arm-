@@ -46,6 +46,8 @@ To Assemble, Use the first image as a reference if needed
 - take the three axis and put them through the holes on the end of the forearm
 - take the sticks that are now hanging of of the servos and slip them on the axis too, there should be 2 on one side and 1 on the other.
 - take the remaining  C Clips and clip them on either side of each axis.
+ - Here is a wiring
+ guide <img width="2967" height="1123" alt="servo_controller — Schematic Editor 12_18_2026 9_47_18 PM" src="https://github.com/user-attachments/assets/738dc0c3-1035-4c63-a112-adffe036063a" />
 ## Wireing 
 - the shoulder servo is connected to pin 9 on the driver 
 - the elbow servo is connected to pin 10 on the driver 
