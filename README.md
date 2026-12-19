@@ -50,8 +50,8 @@ To Assemble, Use the first image as a reference if needed
  guide <img width="2967" height="1123" alt="servo_controller — Schematic Editor 12_18_2026 9_47_18 PM" src="https://github.com/user-attachments/assets/738dc0c3-1035-4c63-a112-adffe036063a" />
 ## Wireing 
 - the shoulder servo is connected to pin 9 on the driver 
-- the elbow servo is connected to pin 10 on the driver 
-- the grabber servo is connected to pin 11 on the driver 
+- the elbow servo is connected to pin 8 on the driver 
+- the grabber servo is connected to pin 7 on the driver 
 - the sticks are connected to pins A0 and A1
 - The driver is connected to the uno
 - the servos and whole robot is powered through the uno so the uno has to be pluged into power to work 
